@@ -1,1 +1,1 @@
-This is from our first docker demo
+This is from our Week 2 bookstore demo.
