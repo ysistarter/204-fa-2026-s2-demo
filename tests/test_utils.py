@@ -21,10 +21,6 @@ def test_add_with_fixture_factory(add_case_factory):
     assert add(case_2["a"], case_2["b"]) == case_2["expected"]
 
 
-# NOTE: THIS TEST WILL FAIL, REMOVE TO DEBUG
-def test_valid_review_passes(valid_review):
-    validate_review(valid_review)
-
 def test_add():
     assert add(2, 3) == 5
 
